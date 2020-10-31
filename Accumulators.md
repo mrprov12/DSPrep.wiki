@@ -83,4 +83,8 @@ for item in mixed_list:
         if b % 2 == 1:
             odds.append(b)
 
+  #set
+    x = set()
+    for i in <some_iterable_object>:
+       x.add(i)
 ```
