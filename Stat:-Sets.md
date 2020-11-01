@@ -400,6 +400,7 @@ A set A is a subset of B if and only if their union is equal to B.
 That is, A⊆B⇔A∪B=B
 
 ### Equality
+The equality of two events can be determined through the examination of inclusion. If an event A is a subset of event B and B is also a subset of event A; it can be determined that the events A and B are equal. 
 
 ### Subsets and Supersets
 Both the issubset() and issuperset() methods return a boolean indicating whether the parameterized set is a subset or superset, respectively, of the calling set object. See below for an example:
