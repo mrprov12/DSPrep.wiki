@@ -13,3 +13,15 @@ can cast lists, tuples, and strs using set()
 
 .remove(elem)
    remove element from set
+
+.union(other_set)
+see stats:sets page
+
+.intersection(other_set)
+see stats:sets page
+
+.difference(other_set)
+see stats:sets page
+
+# sets as accumulators
+see accumulator page
